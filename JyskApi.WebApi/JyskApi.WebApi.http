@@ -1,0 +1,11 @@
+@JyskApi.WebApi_HostAddress = http://localhost:5234
+
+GET {{JyskApi.WebApi_HostAddress}}/openapi/v1.json
+Accept: application/json
+
+###
+
+GET {{JyskApi.WebApi_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="JyskApi.Application/JyskApi.Application.csproj" />
+  <Project Path="JyskApi.Domain/JyskApi.Domain.csproj" />
+  <Project Path="JyskApi.Infrastructure/JyskApi.Infrastructure.csproj" />
+  <Project Path="JyskApi.WebApi/JyskApi.WebApi.csproj" />
+</Solution>
