@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("JyskApi.Infrastructure")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+9966906d01fa54c4240453075a1f3863ae04704e")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+e68645b6c4f9826c7b784971b5befc64398fee8a")]
 [assembly: System.Reflection.AssemblyProductAttribute("JyskApi.Infrastructure")]
 [assembly: System.Reflection.AssemblyTitleAttribute("JyskApi.Infrastructure")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
