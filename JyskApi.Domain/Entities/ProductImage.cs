@@ -11,4 +11,12 @@ public class ProductImage
     public DateTime CreatedAt{get;set;} = DateTime.UtcNow;
     
     public Product? Product{get;set;}
+
+    public ProductImage() { }
+    public ProductImage(Guid ProductId, string url, int order)
+    {
+        this.ProductId = ProductId;
+        Url = url;
+        Order = order;
+    }
 }
